@@ -3,7 +3,7 @@
 
 import os
 
-LINE = "Good morning, trouble. You look great today. The mirror has been rehearsing this."
+LINE = "The mirror has terrible lighting and great taste. Good morning, gorgeous."
 FILENAME = "entry.txt"
 DEFAULT_DIR = "/output"
 
